@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yellboard: LED banner and big text for Android</title>
+<meta name="description" content="Turn your phone into a big, bright sign. Free for Android.">
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: Overpass; src: url(overpass.ttf); font-weight: 100 900; }
+:root { --ink: #14203c; --yellow: #ffc62b; --sky: #dce5ea; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--sky); color: var(--ink); font: 1.1rem/1.5 Overpass, system-ui, sans-serif; }
+main { max-width: 62rem; margin: auto; padding: 1.25rem; }
+header { display: flex; align-items: center; gap: .7rem; font-weight: 800; font-size: 1.3rem; }
+header img { width: 3rem; border-radius: .8rem; }
+.board { margin: 1.2rem 0 0; background: #140820; border: .4rem solid var(--ink); border-radius: 1.4rem; padding: clamp(2rem, 8vw, 5rem) 1rem; text-align: center; }
+h1 { margin: 0; color: #ffd6f3; font-size: clamp(2.4rem, 10vw, 6.2rem); line-height: 1.05; text-shadow: 0 0 .25em #ff2fa8; }
+.get { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin: 1.5rem 0 3rem; }
+.get p { margin: 0; flex: 1 1 18rem; }
+a.button { background: var(--yellow); color: var(--ink); font-weight: 800; font-size: 1.25rem; text-decoration: none; padding: 1.1rem 1.8rem; border-radius: 1rem; }
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.shots { display: flex; gap: 1rem; overflow-x: auto; padding-bottom: .5rem; }
+.shots img { width: min(70vw, 19rem); height: auto; flex: none; border-radius: 1.4rem; border: 2px solid var(--ink); }
+h2 { margin: 3rem 0 .5rem; font-size: 1.6rem; }
+li { margin: .5rem 0; } p, ul, ol { max-width: 40rem; }
+footer { margin: 3rem 0 1rem; } a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt="">Yellboard</header>
+<div class="board"><h1>Say it with a big sign</h1></div>
+<div class="get">
+<a class="button" href="https://github.com/spido07/yellboard/releases/latest/download/yellboard.apk">Download for Android</a>
+<p>Free. Android 8 or newer. No account needed.</p>
+</div>
+<div class="shots">
+<img src="home.png" width="398" height="820" alt="Home screen with a neon Hello sign and ready messages">
+<img src="style.png" width="398" height="820" alt="Editor with sign styles such as Tape, Sun and Pool">
+<img src="ready.png" width="398" height="820" alt="Ready party messages">
+</div>
+<h2>What it does</h2>
+<ul>
+<li>Fills the screen with your words, for airports, concerts, shops, parties and noisy rooms.</li>
+<li>60 styles, 105 fonts, 24 frames and 24 movements.</li>
+<li>Works in English, Hindi, Malayalam, Arabic and Spanish.</li>
+<li>Some looks are free. The others open for 24 hours after you watch one ad. No ad ever appears while your sign is showing.</li>
+</ul>
+<h2>How to install</h2>
+<ol>
+<li>Tap Download and open the file when it finishes.</li>
+<li>Android asks if your browser may install apps, because this app does not come from a store. Allow it only if you downloaded the file from this page.</li>
+<li>Tap Install. You can turn that permission off again afterwards.</li>
+</ol>
+<footer><a href="privacy.html">Privacy</a></footer>
+</main>
+</body>
+</html>
